@@ -9,7 +9,7 @@ Library l=new Library();
 boolean status=true;
 while(status)
 {
-	System.out.print(" choose choices \n 1.add book \n 2. show books \n 3.search book by id \n 4. search book by author \n 5.update book cost by title \n 6. remove book by title");
+	System.out.print(" choose choices \n 1.add book \n 2. show books \n 3.search book by id \n 4. search book by author \n 5.update book cost by title \n 6. remove book by title \n 7. exit");
 	int n=sc.nextInt();
 	switch(n)
 	{
